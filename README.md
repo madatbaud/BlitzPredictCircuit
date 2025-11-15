@@ -206,21 +206,24 @@ User Interaction Flow:
 | Technology | Version | Purpose |
 |-----------|---------|---------|
 | **Solidity** | 0.8.24 | Smart contract language |
-| **fhEVM** | 0.5.4 | Fully homomorphic encryption library |
-| **Hardhat** | 2.22.18 | Development environment |
-| **fhevmjs** | 0.5.6 | FHE operations SDK |
+| **@fhevm/solidity** | 0.9.1 | Fully homomorphic encryption library |
+| **Hardhat** | 2.26.3 | Development environment |
+| **@fhevm/hardhat-plugin** | 0.3.0-1 | FHE Hardhat integration |
+| **@zama-fhe/relayer-sdk** | 0.3.0-5 | FHE operations SDK |
+| **Ethers.js** | 6.13.0 | Ethereum library |
 
 ### Frontend
 | Technology | Version | Purpose |
 |-----------|---------|---------|
 | **React** | 18.3.1 | UI framework |
-| **TypeScript** | 5.6.3 | Type-safe development |
-| **Vite** | 6.0.11 | Build tool and dev server |
-| **Wagmi** | 2.15.6 | Ethereum interactions |
-| **RainbowKit** | 2.3.4 | Wallet connection UI |
+| **TypeScript** | 5.8.3 | Type-safe development |
+| **Vite** | 5.4.19 | Build tool and dev server |
+| **Wagmi** | 2.19.4 | Ethereum interactions |
+| **RainbowKit** | 2.2.9 | Wallet connection UI |
 | **TailwindCSS** | 3.4.17 | Styling framework |
 | **shadcn/ui** | Latest | Component library |
-| **Sonner** | 1.7.2 | Toast notifications |
+| **Sonner** | 1.7.4 | Toast notifications |
+| **React Router** | 6.30.1 | Client-side routing |
 
 ### Deployment & Infrastructure
 | Technology | Purpose |
